@@ -2,6 +2,7 @@
 
 * [安装指南](https://github.com/yourwilliam/yclass_dictionary/wiki/运行指南)
 * [运行指南v1.0](https://github.com/yourwilliam/yclass_dictionary/wiki/鱼课堂字典项目v1.0版本执行帮助文档)
+* [模块流程v1.0](https://github.com/yourwilliam/yclass_dictionary/wiki/模块流程v1.0)
 
 
 ## 工具指南
